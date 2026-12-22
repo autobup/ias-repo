@@ -1,0 +1,30 @@
+Package: com.mks.spoof
+Version: 1.16.3
+Architecture: iphoneos-arm64e
+Maintainer: mks
+Depends: firmware (>= 14.0), ellekit, roothide
+Filename: ./debs/mks_1.16.3_roothide_iphoneos-arm64e.deb
+Size: 389028
+MD5sum: 3d5a88ad4fa01df1a53bd95ebe7cf758
+SHA1: c0ef801d11fcb4e0f65bc24e0b8ca48ce1570f0c
+SHA256: 175fe59b866d2151359b0c17e6ce35d58e1349d3309b2620c75494bf1702247e
+Section: Tweaks
+Description: MKS app, tweak and local daemon for roothide
+Author: mks
+Name: IAS
+
+Package: com.mks.spoof
+Version: 1.16.3
+Architecture: iphoneos-arm64
+Maintainer: mks
+Depends: firmware (>= 14.0), ellekit
+Filename: ./debs/mks_1.16.3_rootless_iphoneos-arm64.deb
+Size: 386304
+MD5sum: 18c73dc7ecdb12cc20e4b7bbcbbc93a7
+SHA1: 927fb2f883677c4ffd45e3e9fd7c7b8c6fa76a72
+SHA256: 9cca9b2ab9af38df5c35ca17e523c75df7053997c62bc8692fc9827d314e5832
+Section: Tweaks
+Description: MKS app, tweak and local daemon for rootless
+Author: mks
+Name: IAS
+

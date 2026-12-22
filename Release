@@ -1,0 +1,28 @@
+Architectures: iphoneos-arm64 iphoneos-arm64e
+Codename: ios
+Components: main
+Date: Tue, 22 Dec 2026 08:29:54 +0000
+Description: IAS private repo
+Label: IAS Repo
+Origin: IAS Repo
+Suite: stable
+MD5Sum:
+ 99d6bf6025167b8d9cf6b6f89ba90398              908 Packages
+ 59bd4257ed4e57a8bd69e78fccc3e2ff              554 Packages.bz2
+ 46549a03ff738fbddba5a02f1d45970a              552 Packages.xz
+ 9c313cb46348275aaf135624d01a3d9b              192 Release
+SHA1:
+ 89c446091c77d2f13f8ccd8e80b64a376bae2a1b              908 Packages
+ c0cff327a039c6c7f0fc6f1caada0b00f1e15feb              554 Packages.bz2
+ 0a5559eb7e7854b35bee85a3b12ff021d7f2e650              552 Packages.xz
+ 4824414735d4d6233915f6628ecb8ab01a091a9a              192 Release
+SHA256:
+ a290f3d38caf6e94b25d45b63803aa27baa128c0c83629e719f12f6b26d64afc              908 Packages
+ 37e360fa0657c2bb1bacc2f8f87ed19fa3aab34c9cb265ac0973d72d3bf0a323              554 Packages.bz2
+ 4a7b0cd15c7af3ca1a9a9dd3a0e7b4d47cdf2f433fbba5a5f400af9ba6648d88              552 Packages.xz
+ 3474a92d1d47df65e75c0c704aa310700db9d0c05e2901651ce3fad0ed23605c              192 Release
+SHA512:
+ 9832fb14eabb3549ff5053f8209b1db4527cfb5ddc4e45ac4755864e6142c412d6c8f2ee245e1a27dd2bd32d420b4c91ef75beb104fcd3f83e82f24c9f7f27b1              908 Packages
+ de56c49a633011f6e831953f539dedfcbc73428ce0c8ca98477b532d0376995f4c484a49835bdd15a4267b87972c7036b8142ca154c2a3367f86d2d0a7ad03d7              554 Packages.bz2
+ f336e43f85b64ab4464cf45956e404f39e79e0dc388cd92b19d38a2f8db370648f68623564ceeb9c08b9ed4a63792b228fa3eadaf5a6a3536906f853856b35bb              552 Packages.xz
+ 9087441ff5b82026c80451689061e5b28f4a6d80b3ed9d83462a4d02fe91152cdafb5aebef699a267d36cc81753a9de4ec6c3865fbb71c1379e35f2289a1c0ad              192 Release
