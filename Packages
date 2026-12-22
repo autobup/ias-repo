@@ -1,17 +1,47 @@
+Package: com.ias.spoof
+Version: 1.16.3
+Architecture: iphoneos-arm64e
+Maintainer: IAS
+Depends: firmware (>= 14.0), ellekit, roothide
+Filename: ./debs/ias_1.16.3_roothide_iphoneos-arm64e.deb
+Size: 389264
+MD5sum: b5550209275b997739d96a0cd298bc1b
+SHA1: b15ffd5df7f1db82f1c4cbbce8aca30c025976d6
+SHA256: cae824f6e2fb292150b1179ee6490b497f4c32343996ec5b8eeb48982cc3ad3e
+Section: Tweaks
+Description: IAS – tweak and daemon for roothide
+Author: IAS
+Name: IAS
+
+Package: com.ias.spoof
+Version: 1.16.3
+Architecture: iphoneos-arm64
+Maintainer: IAS
+Depends: firmware (>= 14.0), ellekit
+Filename: ./debs/ias_1.16.3_rootless_iphoneos-arm64.deb
+Size: 386684
+MD5sum: 20ef99b608e648f0b574a6035fb66021
+SHA1: 4f268db1fb77ef69b57a6f05c9bb73490fdb85b7
+SHA256: e905b5987143c1794e6d330318dc0ed210058884a3d59a85392fde40770ae29c
+Section: Tweaks
+Description: IAS – tweak and daemon for rootless
+Author: IAS
+Name: IAS
+
 Package: com.mks.spoof
 Version: 1.16.3
 Architecture: iphoneos-arm64e
 Maintainer: mks
 Depends: firmware (>= 14.0), ellekit, roothide
 Filename: ./debs/mks_1.16.3_roothide_iphoneos-arm64e.deb
-Size: 389028
-MD5sum: 3d5a88ad4fa01df1a53bd95ebe7cf758
-SHA1: c0ef801d11fcb4e0f65bc24e0b8ca48ce1570f0c
-SHA256: 175fe59b866d2151359b0c17e6ce35d58e1349d3309b2620c75494bf1702247e
+Size: 388760
+MD5sum: 8a3e7de60cc57b1cdf3c4331ca72abbd
+SHA1: 52e4533dd9b72794f3d1741a8e7e6f444b60e612
+SHA256: e9789526d11cd23acd884cea1067f42d98a0e5196094643bfa6ba38d255c4b2a
 Section: Tweaks
 Description: MKS app, tweak and local daemon for roothide
 Author: mks
-Name: IAS
+Name: MKS 改机
 
 Package: com.mks.spoof
 Version: 1.16.3
