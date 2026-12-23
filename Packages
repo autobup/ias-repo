@@ -58,6 +58,36 @@ Description: IAS – tweak and daemon for rootless
 Author: IAS
 Name: IAS
 
+Package: com.ias.spoof
+Version: 1.16.5
+Architecture: iphoneos-arm64
+Maintainer: IAS
+Depends: firmware (>= 14.0), ellekit
+Filename: ./debs/ias_1.16.5_rootless_iphoneos-arm64.deb
+Size: 411360
+MD5sum: b07480cac6b25d509b318333e1afb660
+SHA1: 06b9441cae6b4e74feed20d6dcdca9216600483c
+SHA256: 213d4eb809c937f8ad59ef0543a3eb1bcf87590e36b0ef08b19f58c124fd3af1
+Section: Tweaks
+Description: IAS – tweak and daemon for rootless
+Author: IAS
+Name: IAS
+
+Package: com.ias.spoof
+Version: 1.16.5
+Architecture: iphoneos-arm64e
+Maintainer: IAS
+Depends: firmware (>= 14.0), ellekit, roothide
+Filename: ./debs/ias_1.16.5_roothide_iphoneos-arm64e.deb
+Size: 410304
+MD5sum: 01ed168baacc1cec9c779a6ed3c83fa6
+SHA1: 2bad328a544fbf056c992a9dc6b77f1a8708dccc
+SHA256: 8f27faf67148db80b31209c50439cd61597d4862c79e5bbdaeaa2fef8ae04e5d
+Section: Tweaks
+Description: IAS – tweak and daemon for roothide
+Author: IAS
+Name: IAS
+
 Package: com.mks.spoof
 Version: 1.16.3
 Architecture: iphoneos-arm64e
