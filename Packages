@@ -88,18 +88,3 @@ Description: IAS – tweak and daemon for roothide
 Author: IAS
 Name: IAS
 
-Package: com.mks.spoof
-Version: 1.16.3
-Architecture: iphoneos-arm64e
-Maintainer: mks
-Depends: firmware (>= 14.0), ellekit, roothide
-Filename: ./debs/mks_1.16.3_roothide_iphoneos-arm64e.deb
-Size: 388760
-MD5sum: 8a3e7de60cc57b1cdf3c4331ca72abbd
-SHA1: 52e4533dd9b72794f3d1741a8e7e6f444b60e612
-SHA256: e9789526d11cd23acd884cea1067f42d98a0e5196094643bfa6ba38d255c4b2a
-Section: Tweaks
-Description: MKS app, tweak and local daemon for roothide
-Author: mks
-Name: MKS 改机
-
