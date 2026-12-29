@@ -1,28 +1,28 @@
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Codename: ios
 Components: main
-Date: Sun, 27 Dec 2026 04:10:00 +0000
+Date: Tue, 29 Dec 2026 13:24:40 +0000
 Description: IAS private repo
 Label: IAS Repo
 Origin: IAS Repo
 Suite: stable
 MD5Sum:
- a8a2cc1d6db1ba12a5b5dee4255560bc             5368 Packages
- e2894eeabe577881374e3bbf6585b37e             1604 Packages.bz2
- d23d7314cd2b478f63864c6cbff0c49e             1440 Packages.xz
- b49b3f25dcb0ac42b233de0e052fdc52              192 Release
+ 86be9aa1de4fffc0f0798ed5536916b0             6266 Packages
+ 5a8170d34d2e86b62f0414da3240c8fe             1787 Packages.bz2
+ b205bd7aa0eea1e0082027689b3ff342             1624 Packages.xz
+ 2525861a2e2ec7594dfdf107e815da99              192 Release
 SHA1:
- 51a37c897bafc3f3f3d48786a687f09062a5c62c             5368 Packages
- e7c6df77176cca8e8e4e0761b38af4ed3796540b             1604 Packages.bz2
- ff8a09aaf183d8d6e5c401e732f9f8eb9d2b1e33             1440 Packages.xz
- a1f2f2dd90ca2dda6c2d243fcd8f044a75b0cd1c              192 Release
+ b3cd800d2cc83c308dcf1feb7affdc756fac5e27             6266 Packages
+ 82ee541c3de6a88859591c0719546a0443a7bbac             1787 Packages.bz2
+ 282fa8436cfa7f2238cac4ee961b14de43f464de             1624 Packages.xz
+ b25091a8a3aa49d55111e4a71576d7408c5dc06c              192 Release
 SHA256:
- 1e696c3017ddeec9430d07ee43065f1315566196d348f8ee461633ba2b60c0dc             5368 Packages
- c6bfca70a8de9f7ac81d0cf95cd8285f9f8db0fa7ed540e47e0627ec89643bfb             1604 Packages.bz2
- 76497f8b98e39455a710306ce0adc2eb20733e5161d70aeee62b8d14329d2e78             1440 Packages.xz
- 9bd92db4a0a31f4222cbad0811d2c764587ad5841ba5aa7d4b3a32d16816bcb8              192 Release
+ 27b80a7173f1e8b76b3b2034b29331bbb68fcfb81c9f75b39300581aa4b01ae8             6266 Packages
+ 3d32bbad8d743f534b0e1237186d2d24c3c45b53b43ceeb0f3d9d10871847452             1787 Packages.bz2
+ 7babbd1ef12d3e16a0b4862b004ab47739489044ca86819b85e7ee27c10d8c95             1624 Packages.xz
+ 04e8398dd82f152d2ff4900325add9c9e0cd54d6ce737b9f34c62ca405bd89bd              192 Release
 SHA512:
- c7a15fdd2067955b77b3f24f73259a4c528794f9021b22c83de360d80294b26a36c2eac9314af747b8c6247f05ad11740c5118ee228c7b5eea9d1d160974cd3c             5368 Packages
- 88be0a4e5ca4a31824616f373b9a99772fd0d8be647bca8f08ae8d6c99d740e0abe993647e1804847e9fe56566f63f0ce0770ba443c451b198e7c4080ae4978e             1604 Packages.bz2
- 70656e2d9cc21206fbb044721b8981e1da2c77c37734032bbecbbe230283e7ed47a6ccf55984bff63ed5874b393e7347d55b10788dfaa1a4cccb7e01911ce8e6             1440 Packages.xz
- 1e948eca69a1eb9cdbd23d8c4426135221f58e6374e1e00d4044664dbd117e230d7e6fcaa797ed0a6db81ebb00adbe0e5206903efbf71531e5edc8ccbd03e523              192 Release
+ af7f1baa85cd12b54471d6fa9eb977ea0493b8e11033128845ec028b35bb1b24e14da7adc7c7dda4a081a95c365c6adcd04487d6395df47b083094b73f37b36d             6266 Packages
+ 9bc28c1b16dd7ad5c7ef00883ff1077abfc677a317dc9af9e958f7f1e78d8ca95953bddb2e41c02de35119ba5965c3e07023d76763ca55c104b3ff10792de254             1787 Packages.bz2
+ 78286ccdec9227625910f5bb3fe6cd8b3b6c130ea484758e8b56aec6197a88ddc08a6f12e92e4661ab5aef6f86e5afeee9563db7d1a6344a0a7ec856db99fb1f             1624 Packages.xz
+ 73766817ab64e8cf54a4a601ae6f7cdcfd587644cf756ef021550f84c28bea1cccedc4f7c7f5442b31bf8541201bc77cc2703fc735c2282289d9f8fbbd3861de              192 Release
