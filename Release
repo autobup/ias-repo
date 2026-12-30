@@ -1,28 +1,24 @@
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Codename: ios
 Components: main
-Date: Wed, 30 Dec 2026 01:22:56 +0000
+Date: Wed, 30 Dec 2026 07:27:15 +0000
 Description: IAS private repo
 Label: IAS Repo
 Origin: IAS Repo
 Suite: stable
 MD5Sum:
- 645271b065e10f4f33e292326b8ec404             7597 Packages
- 88c8fe8713387da2f4fe19bfb612994f             2251 Packages.bz2
- f6fd205ca6b7cb1ff8e144f6edbd396a             2016 Packages.xz
- 2efede07874a6e565654805ddfd26b24              192 Release
+ 86be9aa1de4fffc0f0798ed5536916b0             6266 Packages
+ 5a8170d34d2e86b62f0414da3240c8fe             1787 Packages.bz2
+ c299c7787414620225b514bf21f9f16f             1616 Packages.xz
 SHA1:
- ac50ecb5b5334f010325daba692a00b5b38b37c9             7597 Packages
- 595289ba4e91f3208e579c855b567f5e7d8196b7             2251 Packages.bz2
- 0ec09af99a7999d4ed32dd40e7e0710a8996f01f             2016 Packages.xz
- cb0d902c3141bd5c0b184199f043c8749f27c6be              192 Release
+ b3cd800d2cc83c308dcf1feb7affdc756fac5e27             6266 Packages
+ 82ee541c3de6a88859591c0719546a0443a7bbac             1787 Packages.bz2
+ a9c24cde6c9fffcbbff2deb15ad783c84394cbfa             1616 Packages.xz
 SHA256:
- 7bc1b8fa21022c626d0f3bc106f193278485c3d419a11a1b9b4734b0964c90af             7597 Packages
- 857f57fc81e9ff38854db3233482437ee7d956fd46fc2d4d79765624ca8d3790             2251 Packages.bz2
- 965071555caba313eae6b1ad790248a9cfa2e9aa2180f09bcd7fdfbb6a450754             2016 Packages.xz
- a6fa4a825e576415856823968bcbd01848a96ca3d50d373c0e41b4dcf159838d              192 Release
+ 27b80a7173f1e8b76b3b2034b29331bbb68fcfb81c9f75b39300581aa4b01ae8             6266 Packages
+ 3d32bbad8d743f534b0e1237186d2d24c3c45b53b43ceeb0f3d9d10871847452             1787 Packages.bz2
+ 40befc7f20c586cd365deedd501957e6386a6ef6a5e10b0eb13a1ea2acf31e56             1616 Packages.xz
 SHA512:
- ff275c010ee725f87b68b4b66e9b9fb9c6a3223ca7050b31208479085a74702716b35189ed88c252a9854d4804bf99efdaeed1eeaa65e8f0f9a78f13bde73b18             7597 Packages
- ef906297b54785661f6d872d9cc752a90f9d5a2926696cb9cebe3d4fe5b488cc53b13c1cfd87c2f606365c65409129d5d5d551d7b34ed76b5e2e86030c9f4e89             2251 Packages.bz2
- 88aa6fdb4c3f7aff1ba4db795e286163d1f01cb412134ac486165250b8168a5389da9c9eb97e7faa4e17b3a6a50f359e147f87eb4303611e872f281d7925bae7             2016 Packages.xz
- 20c39480195af06b1b7644eff72160a6ac571c93c7d735997ef05018934845e29f9c1b3f4a31e64110c3648bc837e13908683fc390082428d26240a7b011b7c4              192 Release
+ af7f1baa85cd12b54471d6fa9eb977ea0493b8e11033128845ec028b35bb1b24e14da7adc7c7dda4a081a95c365c6adcd04487d6395df47b083094b73f37b36d             6266 Packages
+ 9bc28c1b16dd7ad5c7ef00883ff1077abfc677a317dc9af9e958f7f1e78d8ca95953bddb2e41c02de35119ba5965c3e07023d76763ca55c104b3ff10792de254             1787 Packages.bz2
+ 191be970a2a1f9b5f406659855a55e8a20a9822ca72516998b6d3c7513143d7014ee1f8d4323809cec338dcabbe912175e7d4d3074ca6b8b77b482df9826c8d3             1616 Packages.xz
